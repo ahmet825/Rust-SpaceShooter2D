@@ -28,7 +28,7 @@ eklerken eski bir şeyi kırma (regresyon yok).
 
 | # | İterasyon | Yeni kavram | Durum |
 |---|-----------|-------------|-------|
-| 1 | Oyuncu + sürekli hareket + ateş | `Velocity`, `Transform`, `Time`, sprite | Bekliyor |
+| 1 | Oyuncu + sürekli hareket! + ateş | `Velocity`, `Transform`, `Time`, sprite | Tamam |
 | 2 | Düşman + çarpışma + skor + HUD | `Radius`, `Res<Score>`, UI `Text`, `FontSource` |  Bekliyor |
 | 3 | Dalga (wave) sistemi | `Timer`, sayaçlar, zorluk eğrisi |  Bekliyor |
 | 4 | Düşman çeşitleri + farklı AI | enum component, davranış şablonu |  Bekliyor |
